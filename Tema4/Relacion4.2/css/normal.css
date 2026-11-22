@@ -1,0 +1,33 @@
+body {
+    background-color: lightyellow;
+    border-left: 50px solid deepskyblue;
+    margin: 0;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 12px;
+}
+
+#menu {
+    border: 1px solid blue;
+    background-color: lightblue;
+    margin: 5px 5px 5px 80px;
+    padding: 2px;
+    font-weight: bold;
+}
+
+#contenido {
+    margin-left: 80px;
+}
+
+h1 {
+    font-size: 18px;
+}
+
+#parrafoNormal {
+    display: block;
+}
+
+#marco {
+    border: 1px solid olive;
+    background-color: yellow;
+    padding: 4px;
+}

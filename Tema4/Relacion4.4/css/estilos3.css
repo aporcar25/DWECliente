@@ -1,0 +1,54 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background-color: lightcoral;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#usuario {
+    width: 200px;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid peachpuff;
+    color: white;
+    font-size: 20px;
+    text-align: center;
+    outline: none;
+}
+
+#usuario::placeholder {
+    color: peachpuff;
+}
+
+#requisitos {
+    color: peachpuff;
+    font-size: 13px;
+    padding-left: 20px;
+}
+
+/* Cuando un requisito se cumple: más claro y tachado */
+#requisitos li.ok {
+    color: white;
+    text-decoration: line-through;
+}
+
+#botonEnviar {
+    display: block;
+    margin: 15px auto 0;
+    padding: 6px 25px;
+    border: none;
+    border-radius: 4px;
+    background-color: white;
+    color: lightcoral;
+    cursor: pointer;
+}
+
+/* Botón apagado mientras no se cumplan los requisitos */
+#botonEnviar:disabled {
+    background-color: lightsalmon;
+    color: lightcoral;
+    cursor: not-allowed;
+}

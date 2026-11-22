@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 4</title>
+    <link rel="stylesheet" href="css/estilos4.css">
+</head>
+<body>
+
+    <div id="tarjeta">
+
+        <div id="izquierda">
+            <p id="logo">crowdrise</p>
+            <p id="copyright">© 2018 Crowdrise</p>
+        </div>
+
+        <div id="derecha">
+            <h1>Welcome to Crowdrise</h1>
+            <p class="texto">Let's get you all set up so you can verify your nonprofit and begin setting up your first campaign!</p>
+            <p class="texto">Already have an account? <a href="#">Log in.</a></p>
+
+            <form id="formulario" novalidate>
+
+                <div class="fila">
+                    <div class="campo">
+                        <label for="nombre">First Name</label>
+                        <input type="text" id="nombre" placeholder="Peter">
+                        <span class="mensaje" id="mensajeNombre"></span>
+                    </div>
+                    <div class="campo">
+                        <label for="apellidos">Last Name</label>
+                        <input type="text" id="apellidos" placeholder="Deltondo">
+                        <span class="mensaje" id="mensajeApellidos"></span>
+                    </div>
+                </div>
+
+                <div class="fila">
+                    <div class="campo">
+                        <label for="telefono">Phone</label>
+                        <input type="text" id="telefono" placeholder="612345678">
+                        <span class="mensaje" id="mensajeTelefono"></span>
+                    </div>
+                    <div class="campo">
+                        <label for="email">Email</label>
+                        <input type="text" id="email" placeholder="pdeltondo@crowdrise.com">
+                        <span class="mensaje" id="mensajeEmail"></span>
+                    </div>
+                </div>
+
+                <div class="fila">
+                    <div class="campo">
+                        <label for="contrasena">Password</label>
+                        <input type="password" id="contrasena">
+                        <span class="mensaje" id="mensajeContrasena"></span>
+                    </div>
+                    <div class="campo">
+                        <label for="confirmarContrasena">Confirm Password</label>
+                        <input type="password" id="confirmarContrasena">
+                        <span class="mensaje" id="mensajeConfirmar"></span>
+                    </div>
+                </div>
+
+                <label class="casilla">
+                    <input type="checkbox" id="recibirEmails" checked>
+                    Yes, I want to receive Crowdrise's emails
+                </label>
+
+                <label class="casilla">
+                    <input type="checkbox" id="terminos">
+                    I agree to the <a href="#">Terms</a>, <a href="#">Privacy Policy</a> and <a href="#">Fees</a>.
+                </label>
+                <span class="mensaje" id="mensajeTerminos"></span>
+
+                <button type="submit" id="botonRegistrar">Sign Up</button>
+            </form>
+
+            <p class="texto">Don't work for a nonprofit? <a href="#">You can still fundraise for one.</a></p>
+        </div>
+
+    </div>
+
+    <script src="js/ejercicio4.js"></script>
+</body>
+</html>

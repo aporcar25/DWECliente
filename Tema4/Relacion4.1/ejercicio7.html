@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 7</title>
+    <style>
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        #ayuda {
+            margin-top: 15px;
+            padding: 8px;
+            min-height: 20px;
+            background-color: #fff8c4;
+            border: 1px solid #e0c84a;
+        }
+    </style>
+</head>
+<body>
+    <h1>Formulario de contacto</h1>
+
+    <form id="formulario">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" data-ayuda="Escribe tu nombre completo.">
+
+        <label for="correo">Correo:</label>
+        <input type="text" id="correo" data-ayuda="Escribe tu correo electrónico, por ejemplo nombre@dominio.com.">
+
+        <label for="comentario">Comentario:</label>
+        <textarea id="comentario" rows="5" cols="30" data-ayuda="Escribe aquí el mensaje que quieres enviarnos."></textarea>
+
+        <br><br>
+        <button type="submit" id="enviar" data-ayuda="Pulsa para enviar el formulario.">Enviar</button>
+        <button type="reset" id="resetear" data-ayuda="Pulsa para borrar todo lo que has escrito.">Resetear</button>
+    </form>
+
+    <div id="ayuda"></div>
+
+    <script src="js/ejercicio7.js"></script>
+</body>
+</html>

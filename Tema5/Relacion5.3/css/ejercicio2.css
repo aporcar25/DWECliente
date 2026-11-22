@@ -1,0 +1,31 @@
+#tablero {
+    display: grid;
+    grid-template-columns: repeat(4, 80px);
+    grid-template-rows: repeat(4, 80px);
+    gap: 4px;
+    width: fit-content;
+}
+
+.casilla {
+    background-color: #3b82f6;
+    color: white;
+    font-size: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    user-select: none;
+}
+
+.casilla:hover {
+    background-color: #2563eb;
+}
+
+.hueco {
+    background-color: #e5e7eb;
+    cursor: default;
+}
+
+.hueco:hover {
+    background-color: #e5e7eb;
+}

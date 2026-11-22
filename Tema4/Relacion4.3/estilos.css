@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    background-color: #232323;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+#cabecera {
+    background-color: cadetblue;
+    color: white;
+    padding: 10px;
+}
+
+#cabecera h1 {
+    margin: 5px;
+    font-size: 40px;
+    font-weight: normal;
+}
+
+#cabecera h2 {
+    margin: 0;
+    font-weight: normal;
+    font-size: 20px;
+}
+
+#barra {
+    background-color: white;
+    padding: 5px;
+}
+
+#barra button {
+    background-color: white;
+    color: cadetblue;
+    border: none;
+    padding: 6px 10px;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+#barra button.seleccionado {
+    background-color: cadetblue;
+    color: white;
+}
+
+#mensaje {
+    display: inline-block;
+    width: 200px;
+    color: cadetblue;
+    font-weight: bold;
+}
+
+#contenedor {
+    display: grid;
+    grid-template-columns: repeat(3, 120px);
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.cuadrado {
+    height: 120px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.4s;
+}
