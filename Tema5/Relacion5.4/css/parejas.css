@@ -1,0 +1,66 @@
+body {
+    background-color: #84d0e2;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    font-weight: normal;
+    font-size: 40px;
+}
+
+#tiempo {
+    font-size: 30px;
+    margin: 10px;
+}
+
+#tablero {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 470px;
+    margin: 20px auto;
+    gap: 15px;
+}
+
+.carta {
+    width: 75px;
+    height: 105px;
+    background-color: #f2f2f2;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 40px;
+    line-height: 105px;
+    cursor: pointer;
+    background-image: repeating-linear-gradient(45deg, #f2f2f2, #f2f2f2 15px, #ffffff 15px, #ffffff 17px);
+}
+
+.carta:hover {
+    transform: scale(1.05);
+}
+
+.volteada {
+    background-image: none;
+    background-color: white;
+}
+
+.encontrada {
+    background-image: none;
+    background-color: #d4f5d4;
+    cursor: default;
+}
+
+#btnReiniciar {
+    padding: 8px 20px;
+    background: none;
+    border: 1px solid white;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#btnReiniciar:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}

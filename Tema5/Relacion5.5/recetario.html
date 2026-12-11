@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recetario</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <script type="module" src="js/app.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Recetario</h1>
+    </header>
+
+    <main>
+        <section id="controles">
+            <input type="text" id="buscador" placeholder="Buscar receta por nombre">
+
+            <select id="filtroCategoria">
+                <option value="">Todas las categorías</option>
+            </select>
+
+            <select id="filtroDificultad">
+                <option value="">Todas las dificultades</option>
+                <option value="Fácil">Fácil</option>
+                <option value="Media">Media</option>
+                <option value="Difícil">Difícil</option>
+            </select>
+
+            <select id="orden">
+                <option value="">Sin ordenar</option>
+                <option value="nombre">Nombre (A-Z)</option>
+                <option value="tiempo">Tiempo (menor a mayor)</option>
+                <option value="valoracion">Valoración (mayor a menor)</option>
+            </select>
+
+            <button type="button" id="botonRestablecer">Restablecer filtros</button>
+        </section>
+
+        <p id="contador"></p>
+
+        <div id="contenedor" class="flexbox"></div>
+    </main>
+
+    <section id="detalle" class="oculto">
+        <div class="ventana">
+            <button type="button" id="botonCerrar">X</button>
+            <div id="contenidoDetalle"></div>
+        </div>
+    </section>
+</body>
+</html>
