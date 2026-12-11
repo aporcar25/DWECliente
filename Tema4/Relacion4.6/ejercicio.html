@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Reading List</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header>
+        <div class="logo"></div>
+        <h1>The Reading List</h1>
+    </header>
+
+    <div class="contenedor">
+        <div class="izquierda">
+            <h2>Book</h2>
+
+            <label>Title</label>
+            <input type="text" id="titulo">
+
+            <div class="fila">
+                <div>
+                    <label>Author</label>
+                    <input type="text" id="autor">
+                </div>
+                <div>
+                    <label>Genre</label>
+                    <input type="text" id="genero">
+                </div>
+            </div>
+
+            <hr>
+
+            <button id="btnAnadir">Add Book</button>
+            <button id="btnTerminar">Finish Current Book</button>
+
+            <div class="info">
+                <p>Leyendo ahora: <b id="actual">-</b></p>
+                <p>Siguiente libro: <b id="siguiente">-</b></p>
+                <p>Último leído: <b id="ultimo">-</b></p>
+            </div>
+        </div>
+
+        <div class="derecha">
+            <h2>My Reading List</h2>
+            <ul id="lista"></ul>
+            <p id="contador">Books Read: 0 of 0</p>
+        </div>
+    </div>
+
+    <script src="js/Book.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

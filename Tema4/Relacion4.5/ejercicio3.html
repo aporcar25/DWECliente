@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 3 - Cookies</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        }
+        .config {
+            margin-top: 30px;
+            padding: 15px;
+            border: 1px solid #ccc;
+            width: 300px;
+            background-color: white;
+        }
+        .config label {
+            display: block;
+            margin-top: 10px;
+        }
+        button {
+            margin-top: 15px;
+            padding: 5px 15px;
+        }
+        .nota {
+            font-size: 13px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="saludo"></h1>
+
+    <p>Este es un párrafo de prueba para ver cómo cambian los estilos de la página.</p>
+    <p>Y este es otro párrafo más para que se note el cambio de color y de tamaño.</p>
+
+    <div class="config">
+        <h3>Configuración</h3>
+
+        <label>Color de fondo</label>
+        <input type="color" id="colorFondo" value="#ffffff">
+
+        <label>Color de los párrafos</label>
+        <input type="color" id="colorParrafo" value="#000000">
+
+        <label>Tamaño de letra</label>
+        <select id="tamano">
+            <option value="14px">Pequeña</option>
+            <option value="18px" selected>Normal</option>
+            <option value="24px">Grande</option>
+            <option value="30px">Muy grande</option>
+        </select>
+
+        <br>
+        <button id="btnGuardar">Guardar</button>
+
+        <p class="nota">La configuración se borra al cerrar el navegador.</p>
+    </div>
+
+    <br>
+    <a href="#" id="cerrar">Cerrar sesión</a>
+
+    <script src="js/ejercicio3.js"></script>
+</body>
+</html>

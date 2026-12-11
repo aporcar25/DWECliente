@@ -1,0 +1,143 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #e8e8e8;
+    color: #555;
+}
+
+header {
+    text-align: center;
+    padding-top: 20px;
+}
+
+h1 {
+    font-weight: normal;
+}
+
+h2 {
+    font-weight: normal;
+    font-size: 18px;
+    color: #888;
+}
+
+.logo {
+    width: 30px;
+    height: 30px;
+    margin: auto;
+    border: 5px solid #888;
+    border-radius: 50%;
+}
+
+.contenedor {
+    display: flex;
+    width: 850px;
+    margin: auto;
+    gap: 30px;
+}
+
+.izquierda {
+    width: 35%;
+}
+
+.derecha {
+    width: 65%;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+input {
+    width: 95%;
+    padding: 5px;
+    border: 1px solid #ccc;
+}
+
+.fila {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    width: 100%;
+    padding: 8px;
+    margin-top: 8px;
+    border: none;
+    background-color: #ccc;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #bbb;
+}
+
+#btnTerminar {
+    background-color: #9fb8c9;
+    color: white;
+}
+
+.info {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: white;
+    font-size: 14px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    background-color: white;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 12px;
+    border-bottom: 1px solid #eee;
+}
+
+li p {
+    margin: 0;
+}
+
+.leyendo {
+    background-color: #eef4f8;
+}
+
+.titulo {
+    font-size: 14px;
+}
+
+.autor {
+    font-size: 12px;
+    color: #aaa;
+}
+
+.estado {
+    margin-left: auto;
+    margin-right: 10px;
+    font-size: 12px;
+    color: #999;
+}
+
+.borrar {
+    width: auto;
+    margin: 0;
+    padding: 2px 8px;
+    background: none;
+    color: #aaa;
+}
+
+.borrar:hover {
+    color: red;
+    background: none;
+}
+
+#contador {
+    text-align: center;
+    font-size: 13px;
+    color: #999;
+}
